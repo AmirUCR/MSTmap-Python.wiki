@@ -12,7 +12,7 @@ import mstmap
 
 mst = mstmap.MSTmap()
 mst.set_default_args()
-mst.set_input_file("../example_noargs.txt")
+mst.set_input_file("example_noargs.txt")
 mst.run(quiet=False)
 ```
 
@@ -69,7 +69,7 @@ There are two ways to run MSTmap-Python.
     mst.set_default_args()  # First set all args to defaults - Outputs to output.txt
     mst.set_objective_function("ML")  # Then overwrite with your own
     # ... your other parameters here
-    mst.set_input_file("../my_favorite_example.txt")
+    mst.set_input_file("my_favorite_example.txt")
     mst.run(quiet=False)
     ```
 
