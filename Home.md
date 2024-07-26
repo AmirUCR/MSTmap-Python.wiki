@@ -4,8 +4,8 @@
 # Downloading MSTmap-Python
 pip install [TODO]
 
-# Installing Dependencies
-[TODO]
+# Dependencies
+# None!
 
 # Checking MSTmap-Python
 import mstmap
