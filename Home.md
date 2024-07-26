@@ -44,9 +44,9 @@ There are two ways to run MSTmap-Python.
     mst = mstmap.MSTmap()
     mst.run_from_file("example.txt", quiet=False)  // Optionally, enable quiet mode so we don't flood your terminal.
     ```
-    Running MSTmap from file overwrites all parameters defined in Python, which we address next.
+    Running MSTmap from file overwrites all parameters defined in Python, which we address below. This generates an output.txt with your results. You may use `mst.set_output_file(your_path)` before calling `mst.run_from_file(path)` to change the output file.
 
-1. Using a text file input such as [example_noargs.txt](https://github.com/AmirUCR/MSTmap-Python/blob/master/example_noargs.txt) where no parameters are pre-defined. In this case, you may define your parameters in Python using the functions below:
+1. Using a text file input such as [example_noargs.txt](https://github.com/AmirUCR/MSTmap-Python/blob/master/example_noargs.txt) where no parameters are pre-defined. In this case, you may define your own parameters in Python using the functions below:
     1. `mst.set_input_file(file_path)`: Set the relative input file path which must include columns for each locus and rows for each marker.
     1. `mst.set_output_file(file_path)`: Set the relative output file path.
     1. `mst.set_population_type(str)`: Specifies the type of mapping population being used. Possible values are DH and RILd, where d is any natural number. For example, RIL6 means a RIL population at generation 6. You should use DH for BC1, DH and Hap.
@@ -66,8 +66,9 @@ There are two ways to run MSTmap-Python.
     import mstmap
 
     mst = mstmap.MSTmap()
-    mst.set_default_args()  // First set all args to defaults
+    mst.set_default_args()  // First set all args to defaults - Outputs to output.txt
     mst.set_objective_function("ML")  // Then overwrite with your own
+    // ... your other parameters here
     mst.set_input_file("../my_favorite_example.txt")
     mst.run(quiet=False)
     ```
