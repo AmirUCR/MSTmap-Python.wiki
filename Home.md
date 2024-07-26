@@ -42,7 +42,7 @@ There are two ways to run MSTmap-Python.
     import mstmap
     
     mst = mstmap.MSTmap()
-    mst.run_from_file("example.txt", quiet=False)  // Optionally, enable quiet mode so we don't flood your terminal.
+    mst.run_from_file("example.txt", quiet=False)  # Optionally, enable quiet mode so we don't flood your terminal.
     ```
     Running MSTmap from file overwrites all parameters defined in Python, which we address below. This generates an output.txt with your results. You may use `mst.set_output_file(your_path)` before calling `mst.run_from_file(path)` to change the output file.
 
@@ -66,9 +66,9 @@ There are two ways to run MSTmap-Python.
     import mstmap
 
     mst = mstmap.MSTmap()
-    mst.set_default_args()  // First set all args to defaults - Outputs to output.txt
-    mst.set_objective_function("ML")  // Then overwrite with your own
-    // ... your other parameters here
+    mst.set_default_args()  # First set all args to defaults - Outputs to output.txt
+    mst.set_objective_function("ML")  # Then overwrite with your own
+    # ... your other parameters here
     mst.set_input_file("../my_favorite_example.txt")
     mst.run(quiet=False)
     ```
