@@ -5,7 +5,7 @@
 pip install [TODO]
 
 # Dependencies
-# None!
+# Python 3.12
 
 # Checking MSTmap-Python
 import mstmap
