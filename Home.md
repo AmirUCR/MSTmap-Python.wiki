@@ -2,10 +2,12 @@
 
 ```bash
 # Downloading MSTmap-Python
-pip install [TODO]
+pip install mstmap==1.0.2
 
 # Dependencies
-# Python 3.12
+# Python >= 3.7
+
+# Clone this repo
 
 # Checking MSTmap-Python
 import mstmap
