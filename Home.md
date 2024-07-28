@@ -1,15 +1,22 @@
 # Synopsis
 
 ```bash
+# Dependencies
+# Python >= 3.7
+conda create -n mstmap python -y
+conda activate mstmap
+
 # Downloading MSTmap-Python
 pip install mstmap==1.0.2
 
-# Dependencies
-# Python >= 3.7
+# Get the example files
+wget https://raw.githubusercontent.com/AmirUCR/MSTmap-Python/master/example_noargs.txt
+wget https://raw.githubusercontent.com/AmirUCR/MSTmap-Python/master/example.txt
 
-# Clone this repo
+# Open a Python interpreter
+python
 
-# Checking MSTmap-Python
+# Running MSTmap-Python
 import mstmap
 
 mst = mstmap.MSTmap()
