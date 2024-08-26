@@ -7,7 +7,7 @@ conda create -n mstmap python -y
 conda activate mstmap
 
 # Downloading MSTmap-Python
-pip install mstmap==1.0.2
+pip install mstmap
 
 # Get the example files
 wget https://raw.githubusercontent.com/AmirUCR/MSTmap-Python/master/example_noargs.txt
