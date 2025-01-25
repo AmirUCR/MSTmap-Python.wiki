@@ -26,7 +26,7 @@ mst.run(quiet=False)
 ```
 
 # Interpreting the Output
-Using the default arguments, you will find an output.txt generated next to your script. The output file is self-explanatory and easy to understand. It simply lists the markers in each linkage group. The genetic distances between markers are also available from the output file. Please refer to [example_map.txt](http://34.31.131.237/example_map_input) for an example.
+Using the default arguments, you will find an output.txt generated next to your script. The output file is self-explanatory and easy to understand. It simply lists the markers in each linkage group. The genetic distances between markers are also available from the output file. Please refer to [example_map.txt](https://mstmap.org/example_map_input) for an example.
 
 # Extended Functionality
 Other than the output file, you may directly retrieve the results from the Python interface using the steps below after `mst.run()` or `mst.run_from_file(file_path)` has completed its work:
