@@ -19,14 +19,21 @@ python
 # Running MSTmap-Python
 import mstmap
 
-mst = mstmap.PyMSTmap()
-mst.set_default_args("DH")
-mst.set_input_file("example_noargs.txt")
-mst.run(quiet=False)
+mst = mstmap.PyMSTmap()  # Make sure to create an instance
+mst.set_default_args("DH")  # Make sure to set the population type
+mst.set_input_file("example_noargs.txt")  # By default, outputs to output.txt
+mst.run(quiet=False)  # Optionally, turn quiet to True to avoid flooding your terminal 
 ```
 
 # Interpreting the Output
-Using the default arguments, you will find an output.txt generated next to your script. The output file is self-explanatory and easy to understand. It simply lists the markers in each linkage group. The genetic distances between markers are also available from the output file. Please refer to [example_map.txt](https://mstmap.org/example_map_input) for an example.
+Using the default arguments, you will find an `output.txt` generated next to your script. The output file is self-explanatory and easy to understand. It simply lists the markers in each linkage group. The genetic distances between markers are also available from the output file. Please refer to [example_map.txt](https://mstmap.org/example_map_input) for an example.
+
+<img src="https://github.com/user-attachments/assets/b149cfa9-e1d3-4a04-8676-6bcc6cd44d51" width=30% height=30%>
+
+Here's an output from another (private) dataset with 11 linkage groups where the sizes and bins of each LG is shown:
+
+<img src="https://github.com/user-attachments/assets/4c31785c-6d96-42e8-8934-39a4df87f11c" width=30% height=30%>
+
 
 # Extended Functionality
 Other than the output file, you may directly retrieve the results from the Python interface using the steps below after `mst.run()` or `mst.run_from_file(file_path)` has completed its work:
@@ -51,7 +58,7 @@ There are two ways to run MSTmap-Python.
     ```
     import mstmap
     
-    mst = mstmap.MSTmap()
+    mst = mstmap.PyMSTmap()
     mst.run_from_file("example.txt", quiet=False)  # Optionally, enable quiet mode so we don't flood your terminal.
     ```
     Running MSTmap from file overwrites all parameters defined in Python, which we address below. This generates an output.txt with your results. You may use `mst.set_output_file(your_path)` before calling `mst.run_from_file(path)` to change the output file.
@@ -75,8 +82,8 @@ There are two ways to run MSTmap-Python.
     ```
     import mstmap
 
-    mst = mstmap.MSTmap()
-    mst.set_default_args()  # First set all args to defaults - Outputs to output.txt
+    mst = mstmap.PyMSTmap()
+    mst.set_default_args("DH")  # First set all args to defaults and specify the population type - Outputs to output.txt
     mst.set_objective_function("ML")  # Then overwrite with your own
     # ... your other parameters here
     mst.set_input_file("my_favorite_example.txt")
