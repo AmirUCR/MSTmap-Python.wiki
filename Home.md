@@ -77,6 +77,7 @@ There are two ways to run MSTmap-Python.
     1. `mst.set_objective_function(str)`: Specifies the objective function to be used. Possible choices are COUNT and ML. COUNT refers to the commonly used sum of recombination events objective function and ML refers to the commonly used maximum likelihood objective function.
     1. `mst.set_number_of_loci(int)`: Specifies the total number of markers in the data set.
     1. `mst.set_number_of_individual(int)`: Specifies the total number of mapping lines in the data set.
+    1. `mst.summary()`: Show the default settings before proceeding with run
 
     In the case where you would like to specify only a subset of these parameters and set the rest to their defaults, simply follow the example below:
     ```
