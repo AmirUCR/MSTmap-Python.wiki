@@ -28,11 +28,11 @@ mst.run(quiet=False)  # Optionally, turn quiet to True to avoid flooding your te
 # Interpreting the Output
 Using the default arguments, you will find an `output.txt` generated next to your script. The output file is self-explanatory and easy to understand. It simply lists the markers in each linkage group. The genetic distances between markers are also available from the output file. Please refer to [example_map.txt](https://mstmap.org/example_map_input) for an example.
 
-<img src="https://github.com/user-attachments/assets/b149cfa9-e1d3-4a04-8676-6bcc6cd44d51" width=30% height=30%>
+<img src="https://github.com/user-attachments/assets/b149cfa9-e1d3-4a04-8676-6bcc6cd44d51" width=40% height=40%>
 
 Here's an output from another (private) dataset with 11 linkage groups where the sizes and bins of each LG is shown:
 
-<img src="https://github.com/user-attachments/assets/4c31785c-6d96-42e8-8934-39a4df87f11c" width=30% height=30%>
+<img src="https://github.com/user-attachments/assets/4c31785c-6d96-42e8-8934-39a4df87f11c" width=40% height=40%>
 
 
 # Extended Functionality
