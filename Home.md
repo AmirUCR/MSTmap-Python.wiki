@@ -90,5 +90,20 @@ There are two ways to run MSTmap-Python.
     mst.set_input_file("my_favorite_example.txt")
     mst.run(quiet=False)
     ```
+Here are the default settings for reference:
+```
+Population type: DH
+Population name: LG
+Distance function: kosambi
+Cutoff p-value: 2
+No. mapping distance threshold (cM): 15
+No. mapping size threshold: 0
+Missing threshold: 1
+Estimation before clustering: no
+Detect bad data: yes
+Objective function: COUNT
+Input file: example.txt
+Output file: output.txt
+```
 
 Do not hesitate to create a GitHub issue or contact us via [email](mailto:stelo@cs.ucr.edu).
